@@ -1,0 +1,1 @@
+2026-12-02  fault sample (16 faults x 100 images, sim): 4 rescued, 3 missed (requant/argmax), 7 false alarms, 2 harmless2026-12-02  fault sample (16 faults x 100 images, sim): 4 rescued, 3 missed (requant/argmax), 7 false alarms, 2 harmless

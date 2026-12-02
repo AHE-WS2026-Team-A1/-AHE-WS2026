@@ -1,0 +1,17 @@
+site,value,region,alarm_images,correct,pred_changed,harmful,ending_abft
+3,1,mac_lane,100,98,0,0,false_alarm
+14,0,mac_lane,100,68,31,1,rescued
+16,1,mac_lane,100,98,0,0,false_alarm
+45,1,mac_lane,99,7,93,1,rescued
+100,0,mac_lane,100,98,0,0,false_alarm
+192,1,bias_add,100,98,0,0,false_alarm
+215,1,bias_add,100,25,75,1,rescued
+223,0,bias_add,73,9,91,1,rescued
+320,1,requant,0,98,0,0,harmless
+326,1,requant,0,29,70,1,missed
+334,0,requant,0,98,0,0,harmless
+352,0,argmax,0,42,58,1,missed
+355,1,argmax,0,13,87,1,missed
+358,1,abft_lane,100,98,0,0,false_alarm
+390,0,abft_lane,100,98,0,0,false_alarm
+411,1,abft_lane,100,98,0,0,false_alarm
